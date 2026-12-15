@@ -10,6 +10,11 @@ The pipeline, as described in the paper, consists of:
 3. **dispersion modelling** to distribute those emissions over the territory,
 4. an **exposure estimate** for static or moving entities.
 
+## Archived versions
+
+- **v1.0.0** (26 Nov 2026): [10.5281/zenodo.24568917](https://doi.org/10.5281/zenodo.24568917)
+- All versions: [10.5281/zenodo.24568916](https://doi.org/10.5281/zenodo.24568916), the concept DOI that resolves to the latest release
+
 ## Citation
 
 If you use this code, please cite the associated paper:
